@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVM University - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="main-top">
+    <img src="logo/unnamed.jpg" alt="CVM Logo">
+    <div id="top-title">
+        <h1>Charutar Vidya Mandal University</h1>
+    </div>
+</div>
+
+<nav>
+    <ul id="navi">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="ISTAR.html">ISTAR</a></li>
+        <li><a href="SEMCOM.html">SEMCOM</a></li>
+        <li><a href="MBIT.html">MBIT</a></li>
+        <li><a href="ADIT.html">ADIT</a></li>
+    </ul>
+</nav>
+
+<div id="main-con">
+    <div id="side">
+        <ul id="side-links">
+            <li><a href="#" onclick="loadContent('welcome')">Welcome</a></li>
+            <li><a href="#" onclick="loadContent('commerce')">Faculty of Commerce, Management & Law</a></li>
+            <li><a href="#" onclick="loadContent('engineering')">Faculty of Engineering & Technology</a></li>
+            <li><a href="#" onclick="loadContent('science')">Faculty of Science</a></li>
+            <li><a href="#" onclick="loadContent('education')">Faculty of Education</a></li>
+            <li><a href="#" onclick="loadContent('ayurveda')">Faculty of Ayurvedic Medicine</a></li>
+            <li><a href="#" onclick="loadContent('other')">Other Departments & Institutes</a></li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h2>Welcome to CVM University</h2>
+        <p>
+            Welcome to CVM (Charutar Vidya Mandal) University — one of the leading educational institutions in Gujarat.<br>
+            Click on the links on the left to explore various faculties and departments.
+        </p>
+    </div>
+</div>
+
+<script>
+function loadContent(faculty) {
+    let content = {
+        welcome: `
+            <h2>Welcome to CVM University</h2>
+            <p>
+                CVM University offers world-class education through diverse faculties including Commerce, Engineering, Science, Education, Ayurvedic Medicine, and more.<br>
+                Explore the departments to learn more about courses, research, and student development.
+            </p>
+        `,
+        commerce: `
+            <h2>Faculty of Commerce, Management & Law</h2>
+            <p>
+                Offers a wide array of undergraduate, postgraduate, and doctoral programs in Commerce, Business Administration, and Law.<br>
+                Focused on student-centric learning, industry exposure, and holistic development.
+            </p>
+        `,
+        engineering: `
+            <h2>Faculty of Engineering & Technology</h2>
+            <p>
+                Includes renowned institutes like:
+                <ul>
+                    <li>G H Patel College of Engineering & Technology (GCET)</li>
+                    <li>A D Patel Institute of Technology (ADIT)</li>
+                    <li>Madhuben & Bhanubhai Patel Institute of Technology (MBIT)</li>
+                </ul>
+                Offers cutting-edge programs in AI, Data Science, Electrical, Mechanical, Civil, and more.
+            </p>
+        `,
+        science: `
+            <h2>Faculty of Science</h2>
+            <p>
+                Comprises:
+                <ul>
+                    <li>Institute of Science & Technology for Advanced Studies & Research (ISTAR)</li>
+                    <li>Natubhai V. Patel College of Pure & Applied Sciences</li>
+                    <li>ARIBAS and ISRRE</li>
+                </ul>
+                Offers B.Sc, M.Sc, and Ph.D. programs in Physics, Chemistry, Biology, IT, and other science disciplines.
+            </p>
+        `,
+        education: `
+            <h2>Faculty of Education</h2>
+            <p>
+                Includes:
+                <ul>
+                    <li>Waymade College of Education</li>
+                    <li>S. S. Patel College of Physical Education</li>
+                </ul>
+                Offers B.Ed., M.Ed., B.P.Ed., M.P.E.S., and Ph.D. programs focusing on modern pedagogy and physical education.
+            </p>
+        `,
+        ayurveda: `
+            <h2>Faculty of Ayurvedic Medicine</h2>
+            <p>
+                Integrates traditional Ayurvedic wisdom with modern science and technology.<br>
+                Offers UG, PG, and research programs in Ayurvedic Medicine, aiming for excellence in healthcare education and research.
+            </p>
+        `,
+        other: `
+            <h2>Other Departments & Institutes</h2>
+            <p>
+                CVM University also houses specialized departments and institutes such as:
+                <ul>
+                    <li>Architecture & Planning</li>
+                    <li>Nursing</li>
+                    <li>Language Studies & Applied Social Sciences</li>
+                </ul>
+                These departments provide professional, research, and language-based programs fostering interdisciplinary growth.
+            </p>
+        `
+    };
+
+    document.getElementById("main").innerHTML = content[faculty];
+}
+</script>
+
+
+</body>
+</html>

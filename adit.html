@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVM University - ADIT</title>
+    <link rel="stylesheet" href="adit.css">
+</head>
+<body>
+
+<div id="main-top">
+    <img src="logo/adit.png" alt="CVM Logo">
+    <div id="top-title">
+        <h1>A. D. Patel Institute of Technology</h1>
+    </div>
+</div>
+
+<nav>
+    <ul id="navi">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="ISTAR.html">ISTAR</a></li>
+        <li><a href="SEMCOM.html">SEMCOM</a></li>
+        <li><a href="MBIT.html">MBIT</a></li>
+        <li><a href="ADIT.html">ADIT</a></li>
+    </ul>
+</nav>
+
+<div id="main-con">
+    <div id="side">
+        <ul id="side-links">
+            <li><a href="#" onclick="loadContent('welcome')">ADIT Departments---</a></li>
+            <li><a href="#" onclick="loadContent('ce')">Computer Engineering</a></li>
+            <li><a href="#" onclick="loadContent('it')">Information Technology</a></li>
+            <li><a href="#" onclick="loadContent('civil')">Civil Engineering</a></li>
+            <li><a href="#" onclick="loadContent('ec')">Electronics & Communication</a></li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h2>ADIT College</h2>
+        <p>ADIT offers Engineering and Technology programs under CVM University.</p>
+    </div>
+</div>
+
+<script>
+function loadContent(dept) {
+    let content = {
+        welcome: "<h2>ADIT College</h2><p>ADIT is an engineering college offering undergraduate and postgraduate programs.</p>",
+        ce: "<h2>Computer Engineering</h2><p>Specializes in Software Development, Data Science, AI, and Cyber Security.</p>",
+        it: "<h2>Information Technology</h2><p>Focuses on Web Development, Cloud Computing, Networking, and Security.</p>",
+        civil: "<h2>Civil Engineering</h2><p>Programs in Structural Engineering, Construction, and Environmental Engineering.</p>",
+        ec: "<h2>Electronics & Communication</h2><p>Specializations in VLSI, Embedded Systems, IoT, and Telecommunication.</p>"
+    };
+    document.getElementById('main').innerHTML = content[dept];
+}
+</script>
+
+</body>
+</html>

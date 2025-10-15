@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVM University - SEMCOM</title>
+    <link rel="stylesheet" href="semcom.css">
+</head>
+<body>
+
+<div id="main-top">
+    <img src="logo/semcom.png" alt="CVM Logo">
+    <div id="top-title">
+        <h1>S. G. M. English Medium Commerce College</h1>
+    </div>
+</div>
+
+<nav>
+    <ul id="navi">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="ISTAR.html">ISTAR</a></li>
+        <li><a href="SEMCOM.html">SEMCOM</a></li>
+        <li><a href="MBIT.html">MBIT</a></li>
+        <li><a href="ADIT.html">ADIT</a></li>
+    </ul>
+</nav>
+
+<div id="main-con">
+    <div id="side">
+        <ul id="side-links">
+            <li><a href="#" onclick="loadContent('welcome')">SEMCOM Faculties---</a></li>
+            <li><a href="#" onclick="loadContent('bcom')">B.Com</a></li>
+            <li><a href="#" onclick="loadContent('bba')">BBA</a></li>
+            <li><a href="#" onclick="loadContent('bca')">BCA</a></li>
+            <li><a href="#" onclick="loadContent('mba')">MBA</a></li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h2>SEMCOM College</h2>
+        <p>SEMCOM offers commerce, management, IT, and professional degree programs.</p>
+    </div>
+</div>
+
+<script>
+function loadContent(dept) {
+    let content = {
+        welcome: "<h2>SEMCOM College</h2><p>SEMCOM is a premier commerce and management college under CVM University.</p>",
+        bcom: "<h2>B.Com Program</h2><p>Focuses on Accounting, Finance, Economics, and Business Studies.</p>",
+        bba: "<h2>BBA Program</h2><p>Specialization in Management, HR, Marketing, and Business Leadership.</p>",
+        bca: "<h2>BCA Program</h2><p>Information Technology & Computer Applications undergraduate program.</p>",
+        mba: "<h2>MBA Program</h2><p>Postgraduate program in Management, Finance, Marketing, and HR.</p>"
+    };
+    document.getElementById('main').innerHTML = content[dept];
+}
+</script>
+
+</body>
+</html>

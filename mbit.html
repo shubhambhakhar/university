@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVM University - MBIT</title>
+    <link rel="stylesheet" href="mbit.css">
+</head>
+<body>
+
+<div id="main-top">
+    <img src="logo/mbit.png" alt="CVM Logo">
+    <div id="top-title">
+        <h1>Madhuben & Bhanubhai Patel Institute of Technology</h1>
+    </div>
+</div>
+
+<nav>
+    <ul id="navi">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="ISTAR.html">ISTAR</a></li>
+        <li><a href="SEMCOM.html">SEMCOM</a></li>
+        <li><a href="MBIT.html">MBIT</a></li>
+        <li><a href="ADIT.html">ADIT</a></li>
+    </ul>
+</nav>
+
+<div id="main-con">
+    <div id="side">
+        <ul id="side-links">
+            <li><a href="#" onclick="loadContent('welcome')">MBIT Faculties---</a></li>
+            <li><a href="#" onclick="loadContent('mba')">MBA</a></li>
+            <li><a href="#" onclick="loadContent('mcom')">M.Com</a></li>
+            <li><a href="#" onclick="loadContent('pgdm')">PGDM</a></li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h2>MBIT College</h2>
+        <p>MBIT specializes in Management, Business, and Professional courses.</p>
+    </div>
+</div>
+
+<script>
+function loadContent(dept) {
+    let content = {
+        welcome: "<h2>MBIT College</h2><p>MBIT focuses on professional business education and research.</p>",
+        mba: "<h2>MBA Program</h2><p>Specialization in Marketing, Finance, HR, and International Business.</p>",
+        mcom: "<h2>M.Com Program</h2><p>Advanced studies in Commerce, Accounting, and Financial Management.</p>",
+        pgdm: "<h2>PGDM Program</h2><p>Industry-focused postgraduate diploma in Management and Leadership.</p>"
+    };
+    document.getElementById('main').innerHTML = content[dept];
+}
+</script>
+
+</body>
+</html>

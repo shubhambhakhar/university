@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVM University - ISTAR</title>
+    <link rel="stylesheet" href="istar.css">
+</head>
+<body>
+
+<div id="main-top">
+    <img src="logo/istar3.png" alt="CVM Logo">
+    <div id="top-title">
+        <h1>Institute of Science and Technology for Advanced Studies and Research</h1>
+    </div>
+</div>
+
+<nav>
+    <ul id="navi">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="ISTAR.html">ISTAR</a></li>
+        <li><a href="SEMCOM.html">SEMCOM</a></li>
+        <li><a href="MBIT.html">MBIT</a></li>
+        <li><a href="ADIT.html">ADIT</a></li>
+    </ul>
+</nav>
+
+<div id="main-con">
+    <div id="side">
+        <ul id="side-links">
+            <li><a href="#" onclick="loadContent('welcome')">Welcome to ISTAR</a></li>
+            <li><a href="#" onclick="loadContent('industrialChem')">Industrial Chemistry</a></li>
+            <li><a href="#" onclick="loadContent('it')">Information Technology</a></li>
+            <li><a href="#" onclick="loadContent('env')">Environmental Science & Tech</a></li>
+            <li><a href="#" onclick="loadContent('geo')">Geoinformatics</a></li>
+            <li><a href="#" onclick="loadContent('sct')">Surface Coating Technology</a></li>
+            <li><a href="#" onclick="loadContent('mca')">MCA</a></li>
+            <li><a href="#" onclick="loadContent('cyber')">Cyber Security</a></li>
+        </ul>
+    </div>
+
+    <div id="main">
+        <h2>ISTAR - Institute of Science & Technology for Advanced Studies & Research</h2>
+        <p>
+            ISTAR is a constituent college of CVM University, established in 1999, offering postgraduate, PG Diploma, and Ph.D. programs across science and applied technology disciplines.
+            With strong industry tie-ups, modern infrastructure, and a focus on interdisciplinary research, ISTAR equips students for real-world challenges in science and technology fields.
+        </p>
+    </div>
+</div>
+
+<script>
+function loadContent(faculty) {
+    let content = {
+        welcome: `
+            <h2>Welcome to ISTAR</h2>
+            <p>
+                Established in 1999 by Charutar Vidya Mandal (CVM), ISTAR is a premier postgraduate institution under CVM University.
+                It offers M.Sc., PG Diploma, and Ph.D. programs across various science and applied disciplines.
+                The institute is known for modern labs, Wi-Fi-enabled campus, library resources, and industry-relevant research.
+            </p>
+        `,
+        industrialChem: `
+            <h2>Department of Industrial Chemistry</h2>
+            <p>
+                Offers M.Sc. in Industrial Chemistry with strong emphasis on practical applications and industrial exposure.
+                Features the "Buddy Programme" to help new students transition smoothly into postgraduate life.
+            </p>
+        `,
+        it: `
+            <h2>Department of Information Technology</h2>
+            <p>
+                Offers M.Sc. in Information Technology focusing on software development, AI, data analytics, and emerging tech trends.
+                The department provides Wi-Fi-enabled labs and career placement support.
+            </p>
+        `,
+        env: `
+            <h2>Department of Environmental Science & Technology</h2>
+            <p>
+                Conducts M.Sc. and research programs focusing on environmental sustainability, safety, and waste treatment systems like ETP/STP.
+                Prepares professionals for environmental audit, consultancy, and safety management.
+            </p>
+        `,
+        geo: `
+            <h2>Department of Geoinformatics</h2>
+            <p>
+                Offers postgraduate and research opportunities in Geoinformatics with applications in GIS, remote sensing, and spatial data analytics.
+                Encourages field-based learning and software skills.
+            </p>
+        `,
+        sct: `
+            <h2>Department of Surface Coating Technology</h2>
+            <p>
+                Specializes in coatings and resin technologies. Equipped with modern labs for testing paints, coatings, and conducting resin synthesis.
+                One of the few institutions in India offering such focused training.
+            </p>
+        `,
+        mca: `
+            <h2>Department of MCA (Master of Computer Applications)</h2>
+            <p>
+                A 3-year postgraduate program designed to build software professionals. Covers programming, database systems, web technologies, and project work.
+                Strong placement support through industry partnerships.
+            </p>
+        `,
+        cyber: `
+            <h2>Department of Cyber Security</h2>
+            <p>
+                Offers M.Sc. in Cyber Security focused on digital forensics, ethical hacking, network defense, and data protection.
+                Students gain hands-on experience in labs with exposure to industry tools.
+            </p>
+        `
+    };
+
+    document.getElementById("main").innerHTML = content[faculty];
+}
+</script>
+
+
+</body>
+</html>
